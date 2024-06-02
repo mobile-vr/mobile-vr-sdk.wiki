@@ -16,7 +16,7 @@ To connect your joystick to your mobile, you need to have:
 
 To know if your mobile has this feature download and use the app "USB OTG Checker".
 
-To enable OTG, go to your settings and look for "OTG", or "USB", or "On-the-Go". If you don't find it and your mobile has the feature, it is already enabled.
+To enable OTG, go to your settings and look for "OTG", or "USB", or "On-the-Go". If you don't find it and your mobile has the feature, it is already enabled. Else open a discussion.
 
 To check if your controller is working, you can use the app "Game Controller tester", or the "joystick controller" app from this repo.
 
