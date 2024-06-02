@@ -1,4 +1,4 @@
-# Steps
+# Requirements
 To connect your joystick to your mobile, you need to have:
 - the cable USB-C to USB :
 
