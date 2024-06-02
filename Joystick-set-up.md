@@ -1,6 +1,6 @@
 # Requirements
 To connect your joystick to your mobile, you need to have:
-- the cable USB-C to USB :
+- the OTG cable USB-C to USB female :
 
 ![Capture d'écran 2024-06-02 151756](https://github.com/mobile-vr/mobile-vr-sdk/assets/155061096/e06725be-3f97-479e-a890-6080899132b6)
 
