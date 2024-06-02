@@ -1,3 +1,4 @@
+# Steps
 To connect your joystick to your mobile, you need to have:
 - the cable USB-C to USB :
 
@@ -7,7 +8,7 @@ To connect your joystick to your mobile, you need to have:
 
 <img src="https://github.com/mobile-vr/mobile-vr-sdk/assets/155061096/8926e139-987e-4483-95a1-9094c78f9231" width="300" />
 
-- a controller connector:
+- a controller adapter:
 
 <img src="https://github.com/mobile-vr/mobile-vr-sdk/assets/155061096/d917d8df-800d-4028-9eee-d3b9caf53bdd" width="300" />
 
@@ -19,3 +20,15 @@ To enable OTG, go to your settings and look for "OTG", or "USB", or "On-the-Go".
 
 To check if your controller is working, you can use the app "Game Controller tester", or the "joystick controller" app from this repo.
 
+# Steps
+Connect the controller adapter to the OTG cable.
+
+Conect the OTG cable to your phone.
+
+Turn on your controller.
+
+Go to an app using the controller like "Game Controller tester", or the "joystick controller" app from this repo.
+
+If it is working you are ready to use your joystick!
+
+If not open a bug or discussion.
