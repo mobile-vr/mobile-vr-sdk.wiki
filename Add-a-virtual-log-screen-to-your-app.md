@@ -1,5 +1,7 @@
 # Add a log screen to a base_app
 
+Use the code from the ```research_and_development/virtual_log``` project
+
 ## CMakeLists.txt
 
 I haven't succeeded to use multiple CMakeLists.txt files, with a top level CMakeLists.txt and other CMakeLists.txt for submodules. Thus here's the working approach I propose:
