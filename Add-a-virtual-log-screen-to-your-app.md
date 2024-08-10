@@ -1,6 +1,6 @@
 # Add a log screen to a base_app
 
-Use the code from the ```research_and_development/virtual_log``` project.
+Use the code from the ```research_and_development/virtual_log``` project to get the freetype-2.10.0 directory, and also to understand how to implement this feature in your own app. Basically add the code inside the "keep above" and "keep below" sections from the HelloArActivity.java, add the jni methods at the end of HelloArActivity.java in your main activity, and use the last mobilevr package.
 
 ## CMakeLists.txt
 
