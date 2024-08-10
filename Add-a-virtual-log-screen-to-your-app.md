@@ -1,6 +1,6 @@
 # Add a log screen to a base_app
 
-Use the code from the ```research_and_development/virtual_log``` project
+Use the code from the ```research_and_development/virtual_log``` project.
 
 ## CMakeLists.txt
 
