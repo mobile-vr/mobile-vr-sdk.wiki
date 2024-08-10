@@ -1,8 +1,6 @@
 # Add a log screen to a base_app
 
-## Synchronize CMakeLists.txt
-
-### CMakeLists.txt
+## CMakeLists.txt
 
 I haven't succeeded to use multiple CMakeLists.txt files, with a top level CMakeLists.txt and other CMakeLists.txt for submodules. Thus here's the working approach I propose:
 
@@ -61,7 +59,7 @@ target_link_libraries (
 )
 ```
 
-### build.gradle
+## build.gradle
 
 The build.gradle file is like this:
 
