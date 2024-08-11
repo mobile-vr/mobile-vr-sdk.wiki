@@ -34,3 +34,14 @@ Licenses\log_git_diff
 
 # Other relevant section
 ```
+
+Checklist template in markdown for your task:
+```
+- [] Clean the code
+- [] Complete the README.md, with the template
+- [] Test the app
+- [] Actualize the sdk in ```/sdk``` if you changed the mobilevr package ```/sdk/mobilevr```, if you created new shaders ```/sdk/shaders```, if you implemented a new cpp library with a JNI ```/sdk/cpp``` or other valuable new ressources.
+- [] Actualize the README.md of the repository by adding "Developped" in front of the new feature in section "Features".
+- [] Merge the development branch with the main branch with a message indicating the implemented features.
+- [] Create the release and increment the minor version number. Complete the description with the template.
+```
