@@ -1,8 +1,8 @@
 Once the development of a R&D feature is done on a branch, the project has to be merged with the main branch and released under a new TAG on Github.
 
 # Checklist
-- [] Clean the code
-- [] Complete the README.md, with the following template:
+- Clean the code
+- Complete the README.md, with the following template:
 
 ```
 ![screenshot](/screenshots/<new_project>_screenshot.jpg)
@@ -23,11 +23,11 @@ The logs of differences are here:
 Licenses\log_git_diff
 ```
 
-- [] Test the app
-- [] Actualize the sdk in ```/sdk``` if you changed the mobilevr package ```/sdk/mobilevr```, if you created new shaders ```/sdk/shaders```, if you implemented a new cpp library with a JNI ```/sdk/cpp``` or other valuable new ressources.
-- [] Actualize the README.md of the repository by adding "implemented" in front of the new feature in section "Features".
-- [] Merge the development branch with the main branch with a message indicating the implemented features.
-- [] Create the release and increment the minor version number. Complete the description with the following template:
+- Test the app
+- Actualize the sdk in ```/sdk``` if you changed the mobilevr package ```/sdk/mobilevr```, if you created new shaders ```/sdk/shaders```, if you implemented a new cpp library with a JNI ```/sdk/cpp``` or other valuable new ressources.
+- Actualize the README.md of the repository by adding "implemented" in front of the new feature in section "Features".
+- Merge the development branch with the main branch with a message indicating the implemented features.
+- Create the release and increment the minor version number. Complete the description with the following template:
 ```
 # New features
 
