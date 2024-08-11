@@ -150,3 +150,18 @@ sourceSets {
 The path of the CMakeLists.txt file is defined in the ```externalNativeBuild{}``` part.
 
 The ```sourceSets{}``` specifies where gradle should look for the created cpp libraries once the compilation is done.
+
+## How to use?
+
+A String variable is displayed on the virtual log screen. To add more String you can use:
+```
+VirtualLogWindow.add()
+```
+
+Or you can access directly the public variable:
+```
+VirtualLogWindow.stringArrayBuffer
+```
+
+Limitations:
+- going to the next line or making a tabulation aren't implemented yet. Thus "\n" or "\t" don't work. 
