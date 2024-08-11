@@ -24,7 +24,10 @@ Licenses\log_git_diff
 - Actualize the sdk in ```/sdk``` if you changed the mobilevr package ```/sdk/mobilevr```, if you created new shaders ```/sdk/shaders```, if you implemented a new cpp library with a JNI ```/sdk/cpp``` or other valuable new ressources.
 - Actualize the README.md of the repository by adding "Developped" in front of the new feature in section "Features".
 - Merge the development branch with the main branch with a message indicating the implemented features.
-- Create the release and increment the minor version number. Complete the description with the following template:
+- Create the release: 
+  - increment the minor version number.
+  - give the release title the name ```mobile-vr-sdk vX.X.X```
+  - Complete the description with the following template:
 ```
 # New features
 
@@ -32,7 +35,11 @@ Licenses\log_git_diff
 
 # New shaders
 
-# Other relevant section
+# New files and folders in ```/sdk```
+
+# New dependency
+
+# <Other relevant section>
 ```
 
 Checklist template in markdown for your task:
@@ -44,5 +51,5 @@ Checklist template in markdown for your task:
 - [ ] Actualize the sdk in ```/sdk``` if you changed the mobilevr package ```/sdk/mobilevr```, if you created new shaders ```/sdk/shaders```, if you implemented a new cpp library with a JNI ```/sdk/cpp``` or other valuable new ressources.
 - [ ] Actualize the README.md of the repository by adding "Developped" in front of the new feature in section "Features".
 - [ ] Merge the development branch with the main branch with a message indicating the implemented features.
-- [ ] Create the release and increment the minor version number. Complete the description with the template.
+- [ ] Create the release: increment the minor version number ; give the release title the name ```mobile-vr-sdk vX.X.X``` ; complete the description with the template.
 ```
