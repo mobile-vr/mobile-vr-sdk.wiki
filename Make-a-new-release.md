@@ -33,5 +33,4 @@ Licenses\log_git_diff
 # New shaders
 
 # Other relevant section
-
 ```
