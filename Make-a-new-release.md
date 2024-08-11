@@ -1,4 +1,4 @@
-Once the development of a R&D feature is done on a branch, the project has to be merged with the main branch and release under a new TAG on Github.
+Once the development of a R&D feature is done on a branch, the project has to be merged with the main branch and released under a new TAG on Github.
 
 # Checklist
 - [] Clean the code
