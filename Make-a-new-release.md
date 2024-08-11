@@ -15,9 +15,6 @@ Once the development of a R&D feature is done on a branch, the project has to be
 
 ## Packages and libraries used with version
 
-## Dependencies
-See [Licenses\external_dependencies](Licenses/external_licenses)
-
 ## Modifications from the original codes hello_ar_java<br>app from ARCore SDK for Android 1.41.0
 The logs of differences are here:
 Licenses\log_git_diff
