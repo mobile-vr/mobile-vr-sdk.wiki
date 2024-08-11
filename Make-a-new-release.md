@@ -5,7 +5,7 @@ Once the development of a R&D feature is done on a branch, the project has to be
 - [] Complete the README.md, with the following template:
 
 ```
-![screenshot](/screenshots/binaural_sound_screenshot.jpg)
+![screenshot](/screenshots/<new_project>_screenshot.jpg)
 
 ## Why this baseapp?
 
