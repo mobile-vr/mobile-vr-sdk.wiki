@@ -1,8 +1,6 @@
-# Add a log screen to a base_app
-
 Use the code from the ```research_and_development/virtual_log``` project to get the freetype-2.10.0 directory, and also to understand how to implement this feature in your own app. Basically add the code inside the "keep above" and "keep below" sections from the HelloArActivity.java, add the jni methods at the end of HelloArActivity.java in your main activity, and use the last mobilevr package. Finally don't forget to add the assets/fonts folder with the font file holding the characters images.
 
-## CMakeLists.txt
+# CMakeLists.txt
 
 I haven't succeeded to use multiple CMakeLists.txt files, with a top level CMakeLists.txt and other CMakeLists.txt for submodules. Thus here's the working approach I propose:
 
@@ -61,7 +59,7 @@ target_link_libraries (
 )
 ```
 
-## build.gradle
+# build.gradle
 
 The build.gradle file is like this:
 
@@ -151,7 +149,7 @@ The path of the CMakeLists.txt file is defined in the ```externalNativeBuild{}``
 
 The ```sourceSets{}``` specifies where gradle should look for the created cpp libraries once the compilation is done.
 
-## How to use?
+# How to use?
 
 A String variable is displayed on the virtual log screen. To add more String you can use:
 ```
