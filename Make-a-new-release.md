@@ -22,7 +22,7 @@ Licenses\log_git_diff
 - Change your app name in /src/main/res/values
 - Test the app
 - Actualize the sdk in ```/sdk``` if you changed the mobilevr package ```/sdk/mobilevr```, if you created new shaders ```/sdk/shaders```, if you implemented a new cpp library with a JNI ```/sdk/cpp``` or other valuable new ressources.
-- Actualize the README.md of the repository by adding "Developped" in front of the new feature in section "Features".
+- Actualize the README.md of the repository by adding "Developped" in front of the new feature in section "Features", or by adding the new prototype / demo in the "What can we make?" section.
 - Merge the development branch with the main branch with a message indicating the implemented features.
 - Create the release: 
   - increment the minor version number.
@@ -49,7 +49,7 @@ Checklist template in markdown for your task:
 - [ ] Change your app name in /src/main/res/values
 - [ ] Test the app
 - [ ] Actualize the sdk in ```/sdk``` if you changed the mobilevr package ```/sdk/mobilevr```, if you created new shaders ```/sdk/shaders```, if you implemented a new cpp library with a JNI ```/sdk/cpp``` or other valuable new ressources.
-- [ ] Actualize the README.md of the repository by adding "Developped" in front of the new feature in section "Features".
+- [ ] Actualize the README.md of the repository by adding "Developped" in front of the new feature in section "Features", or by adding the new prototype / demo in the "What can we make?" section.
 - [ ] Merge the development branch with the main branch with a message indicating the implemented features.
 - [ ] Create the release: increment the minor version number ; give the release title the name ```mobile-vr-sdk vX.X.X``` ; complete the description with the template.
 ```
