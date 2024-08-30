@@ -28,6 +28,7 @@ Licenses\log_git_diff
   - increment the minor version number.
   - give the release title the name ```mobile-vr-sdk vX.X.X```
   - Complete the description with the following template:
+- Delete the dev branch
 ```
 # New features
 
@@ -52,4 +53,5 @@ Checklist template in markdown for your task:
 - [ ] Actualize the README.md of the repository by adding "Developped" in front of the new feature in section "Features", or by adding the new prototype / demo in the "What can we make?" section.
 - [ ] Merge the development branch with the main branch with a message indicating the implemented features.
 - [ ] Create the release: increment the minor version number ; give the release title the name ```mobile-vr-sdk vX.X.X``` ; complete the description with the template.
+- [ ] Delete the dev branch
 ```
