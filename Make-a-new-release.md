@@ -35,7 +35,7 @@ Licenses\log_git_diff
 
 # New shaders
 
-# New files and folders in ```/sdk```
+# Modifications or new files and folders in ```/sdk```
 
 # New dependency
 
