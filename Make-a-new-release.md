@@ -28,7 +28,6 @@ Licenses\log_git_diff
   - increment the minor version number.
   - give the release title the name ```mobile-vr-sdk vX.X.X```
   - Complete the description with the following template:
-- Delete the dev branch
 ```
 # New features
 
@@ -42,6 +41,8 @@ Licenses\log_git_diff
 
 # <Other relevant section>
 ```
+
+- Delete the dev branch
 
 Checklist template in markdown for your task:
 ```
